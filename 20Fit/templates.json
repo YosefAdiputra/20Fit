@@ -1,0 +1,123 @@
+[
+  {
+    "id": "tpl_upper_20min_1",
+    "name": "20-Min Upper Body Burn",
+    "goal": "bodybuilding",
+    "durationMinutes": 20,
+    "focus": "upper",
+    "exerciseIds": ["ex_pushups", "ex_dumbbell_row", "ex_shoulder_press", "ex_plank", "ex_dumbbell_curls", "ex_tricep_dips", "ex_dumbbell_flyes", "ex_dumbbell_lateral_raise", "ex_crunches", "ex_side_plank", "ex_pushups", "ex_dumbbell_row", "ex_shoulder_press", "ex_plank", "ex_dumbbell_curls", "ex_tricep_dips"]
+  },
+  {
+    "id": "tpl_lower_20min_1",
+    "name": "20-Min Lower Body Strength",
+    "goal": "bodybuilding",
+    "durationMinutes": 20,
+    "focus": "lower",
+    "exerciseIds": ["ex_squats", "ex_lunges", "ex_glute_bridge", "ex_dumbbell_squats", "ex_wall_sit", "ex_dumbbell_deadlift", "ex_squats", "ex_lunges", "ex_glute_bridge", "ex_dumbbell_squats", "ex_wall_sit", "ex_dumbbell_deadlift", "ex_squats", "ex_lunges", "ex_glute_bridge"]
+  },
+  {
+    "id": "tpl_full_20min_1",
+    "name": "20-Min Full Body Blast",
+    "goal": "bodybuilding",
+    "durationMinutes": 20,
+    "focus": "full",
+    "exerciseIds": ["ex_pushups", "ex_squats", "ex_dumbbell_row", "ex_lunges", "ex_plank", "ex_mountain_climbers", "ex_jumping_jacks", "ex_pushups", "ex_squats", "ex_dumbbell_row", "ex_lunges", "ex_plank", "ex_mountain_climbers", "ex_jumping_jacks", "ex_pushups", "ex_squats"]
+  },
+  {
+    "id": "tpl_upper_15min_1",
+    "name": "15-Min Upper Body Quick",
+    "goal": "bodybuilding",
+    "durationMinutes": 15,
+    "focus": "upper",
+    "exerciseIds": ["ex_pushups", "ex_dumbbell_row", "ex_shoulder_press", "ex_tricep_dips", "ex_dumbbell_curls", "ex_plank", "ex_dumbbell_flyes", "ex_dumbbell_lateral_raise", "ex_crunches", "ex_side_plank", "ex_pushups", "ex_dumbbell_row", "ex_shoulder_press"]
+  },
+  {
+    "id": "tpl_cardio_20min_1",
+    "name": "20-Min Cardio Boost",
+    "goal": "vo2max",
+    "durationMinutes": 20,
+    "focus": "full",
+    "exerciseIds": ["ex_treadmill_run", "ex_mountain_climbers", "ex_burpees", "ex_jumping_jacks"]
+  },
+  {
+    "id": "tpl_cardio_30min_1",
+    "name": "30-Min Cardio Session",
+    "goal": "vo2max",
+    "durationMinutes": 30,
+    "focus": "full",
+    "exerciseIds": ["ex_treadmill_run", "ex_high_knees", "ex_burpees", "ex_mountain_climbers", "ex_jumping_jacks"]
+  },
+  {
+    "id": "tpl_mixed_20min_1",
+    "name": "20-Min Mixed Training",
+    "goal": "generalFitness",
+    "durationMinutes": 20,
+    "focus": "mixed",
+    "exerciseIds": ["ex_pushups", "ex_squats", "ex_mountain_climbers", "ex_plank", "ex_lunges", "ex_jumping_jacks", "ex_dumbbell_row", "ex_burpees", "ex_pushups", "ex_squats", "ex_mountain_climbers", "ex_plank", "ex_lunges", "ex_jumping_jacks", "ex_dumbbell_row"]
+  },
+  {
+    "id": "tpl_upper_10min_1",
+    "name": "10-Min Upper Body Express",
+    "goal": "bodybuilding",
+    "durationMinutes": 10,
+    "focus": "upper",
+    "exerciseIds": ["ex_pushups", "ex_dumbbell_curls", "ex_tricep_dips", "ex_shoulder_press", "ex_dumbbell_row", "ex_plank", "ex_dumbbell_flyes", "ex_pushups", "ex_dumbbell_curls"]
+  },
+  {
+    "id": "tpl_lower_15min_1",
+    "name": "15-Min Lower Body Focus",
+    "goal": "bodybuilding",
+    "durationMinutes": 15,
+    "focus": "lower",
+    "exerciseIds": ["ex_squats", "ex_lunges", "ex_glute_bridge", "ex_wall_sit", "ex_dumbbell_squats", "ex_dumbbell_deadlift", "ex_squats", "ex_lunges", "ex_glute_bridge", "ex_wall_sit", "ex_dumbbell_squats", "ex_dumbbell_deadlift"]
+  },
+  {
+    "id": "tpl_full_25min_1",
+    "name": "25-Min Full Body Challenge",
+    "goal": "generalFitness",
+    "durationMinutes": 25,
+    "focus": "full",
+    "exerciseIds": ["ex_pushups", "ex_squats", "ex_dumbbell_row", "ex_lunges", "ex_plank", "ex_mountain_climbers"]
+  },
+  {
+    "id": "tpl_cardio_15min_1",
+    "name": "15-Min Cardio Quick",
+    "goal": "vo2max",
+    "durationMinutes": 15,
+    "focus": "full",
+    "exerciseIds": ["ex_burpees", "ex_mountain_climbers", "ex_jumping_jacks", "ex_high_knees"]
+  },
+  {
+    "id": "tpl_upper_30min_1",
+    "name": "30-Min Upper Body Power",
+    "goal": "bodybuilding",
+    "durationMinutes": 30,
+    "focus": "upper",
+    "exerciseIds": ["ex_pushups", "ex_dumbbell_row", "ex_shoulder_press", "ex_dumbbell_flyes", "ex_dumbbell_curls", "ex_tricep_dips", "ex_plank"]
+  },
+  {
+    "id": "tpl_lower_25min_1",
+    "name": "25-Min Lower Body Strength",
+    "goal": "bodybuilding",
+    "durationMinutes": 25,
+    "focus": "lower",
+    "exerciseIds": ["ex_squats", "ex_lunges", "ex_dumbbell_squats", "ex_glute_bridge", "ex_dumbbell_deadlift", "ex_wall_sit"]
+  },
+  {
+    "id": "tpl_mixed_15min_1",
+    "name": "15-Min Mixed Workout",
+    "goal": "generalFitness",
+    "durationMinutes": 15,
+    "focus": "mixed",
+    "exerciseIds": ["ex_pushups", "ex_squats", "ex_mountain_climbers", "ex_plank", "ex_lunges", "ex_jumping_jacks", "ex_dumbbell_row", "ex_burpees", "ex_pushups", "ex_squats", "ex_mountain_climbers", "ex_plank"]
+  },
+  {
+    "id": "tpl_full_10min_1",
+    "name": "10-Min Full Body Express",
+    "goal": "generalFitness",
+    "durationMinutes": 10,
+    "focus": "full",
+    "exerciseIds": ["ex_pushups", "ex_squats", "ex_plank", "ex_jumping_jacks", "ex_mountain_climbers", "ex_lunges", "ex_pushups", "ex_squats", "ex_plank"]
+  }
+]
+

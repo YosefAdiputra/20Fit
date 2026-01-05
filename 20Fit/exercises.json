@@ -1,0 +1,234 @@
+[
+  {
+    "id": "ex_pushups",
+    "name": "Push-Ups",
+    "category": "upper",
+    "muscleGroup": "chest",
+    "equipmentRequired": null,
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Standard push-ups focusing on chest and triceps.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_dumbbell_row",
+    "name": "Dumbbell Row",
+    "category": "upper",
+    "muscleGroup": "back",
+    "equipmentRequired": "dumbbells",
+    "durationSeconds": 60,
+    "reps": null,
+    "description": "Bent-over row with dumbbells targeting back muscles.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_shoulder_press",
+    "name": "Dumbbell Shoulder Press",
+    "category": "upper",
+    "muscleGroup": "shoulders",
+    "equipmentRequired": "dumbbells",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Overhead press with dumbbells for shoulder strength.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_plank",
+    "name": "Plank",
+    "category": "upper",
+    "muscleGroup": "core",
+    "equipmentRequired": "mat",
+    "durationSeconds": 60,
+    "reps": null,
+    "description": "Hold plank position to strengthen core.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_squats",
+    "name": "Bodyweight Squats",
+    "category": "lower",
+    "muscleGroup": "legs",
+    "equipmentRequired": null,
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Standard squats for leg strength.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_lunges",
+    "name": "Walking Lunges",
+    "category": "lower",
+    "muscleGroup": "legs",
+    "equipmentRequired": null,
+    "durationSeconds": 60,
+    "reps": null,
+    "description": "Forward lunges alternating legs.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_glute_bridge",
+    "name": "Glute Bridge",
+    "category": "lower",
+    "muscleGroup": "glutes",
+    "equipmentRequired": "mat",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Hip bridge to activate glutes.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_dumbbell_curls",
+    "name": "Dumbbell Bicep Curls",
+    "category": "upper",
+    "muscleGroup": "arms",
+    "equipmentRequired": "dumbbells",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Bicep curls with dumbbells.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_tricep_dips",
+    "name": "Tricep Dips",
+    "category": "upper",
+    "muscleGroup": "arms",
+    "equipmentRequired": null,
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Tricep dips using bodyweight.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_mountain_climbers",
+    "name": "Mountain Climbers",
+    "category": "cardio",
+    "muscleGroup": "fullBody",
+    "equipmentRequired": "mat",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "High-intensity cardio exercise.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_burpees",
+    "name": "Burpees",
+    "category": "cardio",
+    "muscleGroup": "fullBody",
+    "equipmentRequired": null,
+    "durationSeconds": 60,
+    "reps": null,
+    "description": "Full-body explosive movement.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_treadmill_run",
+    "name": "Treadmill Run",
+    "category": "cardio",
+    "muscleGroup": "legs",
+    "equipmentRequired": "treadmill",
+    "durationSeconds": 300,
+    "reps": null,
+    "description": "Moderate pace running on treadmill.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_dumbbell_squats",
+    "name": "Dumbbell Squats",
+    "category": "lower",
+    "muscleGroup": "legs",
+    "equipmentRequired": "dumbbells",
+    "durationSeconds": 60,
+    "reps": null,
+    "description": "Squats holding dumbbells for added resistance.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_crunches",
+    "name": "Crunches",
+    "category": "upper",
+    "muscleGroup": "core",
+    "equipmentRequired": "mat",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Abdominal crunches on mat.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_dumbbell_deadlift",
+    "name": "Dumbbell Deadlift",
+    "category": "lower",
+    "muscleGroup": "back",
+    "equipmentRequired": "dumbbells",
+    "durationSeconds": 60,
+    "reps": null,
+    "description": "Deadlift with dumbbells for posterior chain.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_jumping_jacks",
+    "name": "Jumping Jacks",
+    "category": "cardio",
+    "muscleGroup": "fullBody",
+    "equipmentRequired": null,
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Classic cardio warm-up exercise.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_dumbbell_flyes",
+    "name": "Dumbbell Flyes",
+    "category": "upper",
+    "muscleGroup": "chest",
+    "equipmentRequired": "dumbbells",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Chest flyes with dumbbells.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_wall_sit",
+    "name": "Wall Sit",
+    "category": "lower",
+    "muscleGroup": "legs",
+    "equipmentRequired": null,
+    "durationSeconds": 60,
+    "reps": null,
+    "description": "Isometric hold against wall.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_side_plank",
+    "name": "Side Plank",
+    "category": "upper",
+    "muscleGroup": "core",
+    "equipmentRequired": "mat",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Side plank for oblique strength.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_dumbbell_lateral_raise",
+    "name": "Lateral Raise",
+    "category": "upper",
+    "muscleGroup": "shoulders",
+    "equipmentRequired": "dumbbells",
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Side lateral raises for shoulders.",
+    "mediaName": null
+  },
+  {
+    "id": "ex_high_knees",
+    "name": "High Knees",
+    "category": "cardio",
+    "muscleGroup": "legs",
+    "equipmentRequired": null,
+    "durationSeconds": 45,
+    "reps": null,
+    "description": "Running in place with high knees.",
+    "mediaName": null
+  }
+]
+
