@@ -35,6 +35,7 @@ enum FitnessGoal: String, Codable, CaseIterable {
 enum EquipmentType: String, Codable, CaseIterable {
     case treadmill
     case dumbbells
+    case kettlebells
     case mat
     case none
     
@@ -42,6 +43,7 @@ enum EquipmentType: String, Codable, CaseIterable {
         switch self {
         case .treadmill: return "Treadmill"
         case .dumbbells: return "Dumbbells"
+        case .kettlebells: return "Kettlebells"
         case .mat: return "Mat"
         case .none: return "None"
         }
